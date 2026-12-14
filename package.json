@@ -1,0 +1,24 @@
+{
+  "name": "react-weather-app",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "start": "vite --port 3000 --strictPort",
+    "build": "vite build"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@fortawesome/fontawesome-svg-core": "6.7.2",
+    "@fortawesome/free-solid-svg-icons": "6.7.2",
+    "@fortawesome/react-fontawesome": "0.2.2",
+    "bootstrap": "5.3.3",
+    "i18n-iso-countries": "7.14.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "vite": "6.4.1"
+  }
+}

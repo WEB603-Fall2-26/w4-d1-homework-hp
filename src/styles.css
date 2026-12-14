@@ -1,0 +1,4 @@
+body { min-height: 100vh; background: #eaf3f9; color: #17334b; }
+.weather-app { max-width: 34rem; }
+.weather-panel { border-color: #b7cfdd; border-radius: 1rem; }
+.weather-panel .card-body { padding: 1.5rem; }
